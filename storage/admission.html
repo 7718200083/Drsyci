@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#163878">
+    <title>Admissions | UMS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Bengali:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+</head>
+<body data-page="admissions">
+<div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+        <a class="brand" href="?page=center"><div class="brand-mark">U</div><div><strong>University</strong><span>Management System</span></div></a>
+        <nav>
+                        <a class="nav-item " href="?page=center"><i data-lucide="layout-dashboard"></i><span>Dashboard</span></a><a class="nav-item active" href="?page=admissions"><i data-lucide="user-plus"></i><span>Admissions</span></a><a class="nav-item " href="?page=center-students"><i data-lucide="users"></i><span>My Students</span></a><a class="nav-item " href="?page=collections"><i data-lucide="badge-dollar-sign"></i><span>Fee Collection</span></a><a class="nav-item " href="?page=wallet"><i data-lucide="wallet"></i><span>Wallet</span></a><a class="nav-item " href="?page=attendance"><i data-lucide="clipboard-check"></i><span>Attendance</span></a><a class="nav-item " href="?page=center-exams"><i data-lucide="calendar-check"></i><span>Exams</span></a><a class="nav-item " href="?page=center-results"><i data-lucide="file-check-2"></i><span>Results</span></a><a class="nav-item " href="?page=center-certificates"><i data-lucide="award"></i><span>Certificates</span></a><a class="nav-item " href="?page=center-notices"><i data-lucide="megaphone"></i><span>Notices</span></a><a class="nav-item " href="?page=support"><i data-lucide="messages-square"></i><span>Support</span></a>                    </nav>
+        <a class="nav-item logout" href="?page=logout"><i data-lucide="log-out"></i><span>Logout</span></a>
+    </aside>
+    <main class="main">
+        <button class="menu-btn" id="menuBtn"><i data-lucide="menu"></i></button>
+
+<header class="content-head"><div><div class="breadcrumb">University <i data-lucide="chevron-right"></i> Admissions</div><h1>Student Admission</h1></div><div class="head-actions"><button class="icon-btn" title="Notifications"><i data-lucide="bell"></i><b>3</b></button><button class="icon-btn theme-toggle" title="Toggle theme"><i data-lucide="moon"></i></button><button class="avatar" title="Profile">C</button></div></header><section class="admission-layout">
+  <article class="panel admission-form-panel">
+    <div class="panel-head"><div><h2>New Student Admission</h2><p>Enter student personal and course details</p></div><span class="step-badge">1 of 1</span></div>
+    <form method="post" class="admission-form">
+      <input type="hidden" name="csrf_token" value="2ec066f8912b32a8f99e1da3948d40796ac4bb435ba8d97a3b9733a6296c8323">
+      <div class="form-grid">
+        <label class="field">Student name<input name="admission_name" required placeholder="Full name"></label>
+        <label class="field">Mobile number<input name="admission_mobile" required placeholder="+91 00000 00000"></label>
+        <label class="field">Email<input name="admission_email" type="email" placeholder="student@email.com"></label>
+        <label class="field">Date of birth<input name="admission_dob" type="date"></label>
+        <label class="field span2">Select course<select name="course_id" required><option value="">Choose course</option><option value="2">Bachelor of Business Administration (BBA)</option><option value="3">Bachelor of Commerce (B.Com)</option><option value="1">Bachelor of Computer Applications (BCA)</option></select></label>
+      </div>
+      <button class="btn primary" type="submit"><i data-lucide="user-plus"></i> Create Admission</button>
+    </form>
+  </article>
+  <article class="panel admission-help"><div class="module-icon"><i data-lucide="shield-check"></i></div><h2>Admission checklist</h2><ul><li>Personal details verified</li><li>Mobile number duplicate checked</li><li>Default password: password123</li><li>Admin approval may be required</li></ul></article>
+</section>
+    </main>
+</div>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

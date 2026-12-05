@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#163878">
+    <title>Portal Login | UMS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Bengali:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+</head>
+<body data-page="login">
+
+<main class="auth-page">
+  <section class="auth-showcase"><a class="auth-brand" href="?page=home"><div class="brand-mark">U</div><strong>UNIVERSITY</strong></a><div class="auth-art"><div class="orbit o1"></div><div class="orbit o2"></div><div class="auth-card-main"><i data-lucide="graduation-cap"></i><span>Smart University</span><b>Learning portal</b></div></div><blockquote>“Education is the passport to the future.”<cite>— Malcolm X</cite></blockquote></section>
+  <section class="auth-form-wrap"><a class="back-home" href="?page=home"><i data-lucide="arrow-left"></i> Back to website</a><form class="auth-form" method="post"><input type="hidden" name="csrf_token" value="b8a9540d57a143fcf430c2c11f88fe44bc8013666429ca4c7aff5918cfd8cb12"><div class="auth-heading"><span class="eyebrow">Welcome back</span><h1>Sign in to your account</h1><p>Choose your role and enter your credentials.</p></div><div class="role-tabs"><label><input type="radio" name="role" value="student" checked><span><i data-lucide="graduation-cap"></i>Student</span></label><label><input type="radio" name="role" value="center"><span><i data-lucide="building-2"></i>Center</span></label><label><input type="radio" name="role" value="admin"><span><i data-lucide="shield-check"></i>Admin</span></label></div><label class="field">Email / Registration No<input type="text" name="email" placeholder="Enter email or registration number" required></label><label class="field">Password<div class="password-field"><input type="password" name="password" placeholder="Enter password" required><button type="button" id="togglePassword"><i data-lucide="eye"></i></button></div></label><div class="form-row"><label class="check"><input type="checkbox"> Remember me</label><a href="#">Forgot password?</a></div><button class="btn primary login-submit" type="submit">Sign in <i data-lucide="arrow-right"></i></button><div class="auth-divider"><span>Demo password: password123</span></div><a class="btn outline full" href="?page=register">Apply to become a study center</a></form></section>
+</main>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#163878">
+    <title>Wallet Requests | UMS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Bengali:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+</head>
+<body data-page="wallet-requests">
+<div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+        <a class="brand" href="?page=admin"><div class="brand-mark">U</div><div><strong>University</strong><span>Management System</span></div></a>
+        <nav>
+                        <a class="nav-item " href="?page=admin"><i data-lucide="layout-dashboard"></i><span>Dashboard</span></a><a class="nav-item " href="?page=centers"><i data-lucide="building-2"></i><span>Centers</span></a><a class="nav-item " href="?page=students"><i data-lucide="graduation-cap"></i><span>Students</span></a><a class="nav-item " href="?page=courses"><i data-lucide="library"></i><span>Courses</span></a><a class="nav-item " href="?page=fees"><i data-lucide="wallet-cards"></i><span>Fee Management</span></a><a class="nav-item active" href="?page=wallet-requests"><i data-lucide="wallet"></i><span>Wallet Requests</span></a><a class="nav-item " href="?page=exams"><i data-lucide="calendar-check"></i><span>Exams</span></a><a class="nav-item " href="?page=results"><i data-lucide="file-check-2"></i><span>Results</span></a><a class="nav-item " href="?page=certificates"><i data-lucide="award"></i><span>Certificates</span></a><a class="nav-item " href="?page=notices"><i data-lucide="megaphone"></i><span>Notices</span></a><a class="nav-item " href="?page=reports"><i data-lucide="chart-no-axes-column"></i><span>Reports</span></a>            <div class="nav-label">SYSTEM</div>
+            <a class="nav-item " href="?page=settings"><i data-lucide="settings"></i><span>Settings</span></a>                    </nav>
+        <a class="nav-item logout" href="?page=logout"><i data-lucide="log-out"></i><span>Logout</span></a>
+    </aside>
+    <main class="main">
+        <button class="menu-btn" id="menuBtn"><i data-lucide="menu"></i></button>
+
+<header class="content-head"><div><div class="breadcrumb">University <i data-lucide="chevron-right"></i> Wallet Requests</div><h1>Wallet Recharge Requests</h1></div><div class="head-actions"><button class="icon-btn" title="Notifications"><i data-lucide="bell"></i><b>3</b></button><button class="icon-btn theme-toggle" title="Toggle theme"><i data-lucide="moon"></i></button><button class="avatar" title="Profile">S</button></div></header><section class="panel module-panel">
+  <div class="module-heading"><div class="module-icon"><i data-lucide="wallet"></i></div><div><h2>Recharge Requests</h2><p>1 pending requests</p></div></div>
+  <div class="module-table table-wrap"><table><thead><tr><th>Center</th><th>Amount</th><th>Transaction ID</th><th>Status</th><th>Action</th></tr></thead><tbody>
+  <tr><td><b>Capital Study Center</b><br><small>UNI-DL-001</small></td><td>₹1.25</td><td>VERIFY-WALLET-APPROVAL</td><td><span class="status pending">Pending</span></td><td><div class="decision-actions"><form method="post"><input type="hidden" name="csrf_token" value="94dd72154e5c02af512627bebe13c0773eec6f84647e31f893441504fe5990dc"><input type="hidden" name="wallet_request_id" value="2"><button class="btn primary compact" name="wallet_decision" value="approve">Approve</button></form><form method="post"><input type="hidden" name="csrf_token" value="94dd72154e5c02af512627bebe13c0773eec6f84647e31f893441504fe5990dc"><input type="hidden" name="wallet_request_id" value="2"><button class="btn reject compact" name="wallet_decision" value="reject">Reject</button></form></div></td></tr>  </tbody></table></div>
+</section>
+<section class="panel table-panel"><div class="panel-head"><div><h2>Recent Wallet Ledger</h2><p>Latest credited / debited transactions</p></div></div><div class="table-wrap"><table><thead><tr><th>Center</th><th>Type</th><th>Amount</th><th>Before</th><th>After</th><th>Reference</th><th>Date</th></tr></thead><tbody><tr><td colspan="7">No wallet transactions.</td></tr></tbody></table></div></section>
+    </main>
+</div>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
